@@ -1,8 +1,3 @@
-Welcome to the wiki!
+Ask for help in the issues section.
 
-
-I will explain how each file works in their own respective pages.
-
-
-
-Please report issues if you find any.
+Each file has it's own description. If you can't find what your looking for, look in the actual file.
